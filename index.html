@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mon Portfolio</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      nav {
+        background-color: #333;
+        padding: 10px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-right: 15px;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+      }
+
+      section {
+        padding: 40px;
+      }
+
+      h2 {
+        color: #333;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 50%;
+      }
+
+      table,
+      th,
+      td {
+        border: 1px solid #333;
+      }
+
+      th,
+      td {
+        padding: 8px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #333;
+        color: white;
+      }
+
+      input,
+      textarea,
+      select {
+        display: block;
+        margin-bottom: 10px;
+        padding: 8px;
+        width: 300px;
+      }
+
+      button {
+        padding: 8px 20px;
+        background-color: #333;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+
+      footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home">
+      <h2>Bienvenue sur mon Portfolio</h2>
+      <p>Je suis développeur web. Voici une vidéo de présentation :</p>
+      <video width="400" controls>
+        <source
+          src="https://www.w3schools.com/html/mov_bbb.mp4"
+          type="video/mp4"
+        />
+        Votre navigateur ne supporte pas la vidéo.
+      </video>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About</h2>
+      <p>Je m'appelle Lynda. Je suis passionné par le développement web.</p>
+
+      <p>Écoutez ma présentation audio :</p>
+      <audio controls>
+        <source
+          src="https://www.w3schools.com/html/horse.mp3"
+          type="audio/mpeg"
+        />
+        Votre navigateur ne supporte pas l'audio.
+      </audio>
+
+      <h3>Mes compétences</h3>
+      <table>
+        <tr>
+          <th>Compétence</th>
+          <th>Niveau</th>
+        </tr>
+        <tr>
+          <td>HTML / CSS</td>
+          <td>Expert</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Avancé</td>
+        </tr>
+        <tr>
+          <td>React</td>
+          <td>Intermédiaire</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+      <h2>Work</h2>
+      <p>Voici mes projets :</p>
+      <ul>
+        <li>Projet 1 : Site e-commerce</li>
+        <li>Projet 2 : Application mobile</li>
+        <li>Projet 3 : Dashboard analytics</li>
+      </ul>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <p>Mon parcours :</p>
+      <ul>
+        <li>2023 - Présent : Développeur Front-End</li>
+        <li>2021 - 2023 : Développeur Junior</li>
+        <li>2018 - 2021 : Licence en Informatique, Université de Tunis</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <label for="nom">Nom :</label>
+        <input
+          type="text"
+          id="nom"
+          name="nom"
+          placeholder="Votre nom"
+          required
+        />
+
+        <label for="email">Email :</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Votre email"
+          required
+        />
+
+        <label for="sujet">Sujet :</label>
+        <select id="sujet" name="sujet">
+          <option value="">-- Choisir --</option>
+          <option value="projet">Projet</option>
+          <option value="collaboration">Collaboration</option>
+          <option value="autre">Autre</option>
+        </select>
+
+        <label for="message">Message :</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="Votre message"
+        ></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2025 Lynda - Mon Portfolio</p>
+    </footer>
+  </body>
+</html>
